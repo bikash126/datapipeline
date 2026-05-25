@@ -55,7 +55,7 @@ services:
     image: trinodb/trino:latest
     container_name: trino
     ports:
-      - "8080:8080"
+      - "8082:8080"
     volumes:
       - ./trino-conf/catalog:/etc/trino/catalog
       - trino_metadata:/var/trino/metadata
